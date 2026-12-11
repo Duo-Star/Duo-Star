@@ -26,6 +26,12 @@
   <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Duo-Star&layout=compact&langs_count=10&role=OWNER,COLLABORATOR" alt="Duo-Star's Top Langs" height="150" />
 </p>
 
+### 🧊 3D 贡献图
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="Duo-Star's 3D contribution graph" />
+</p>
+
 ---
 
 ### 🐸 爱好

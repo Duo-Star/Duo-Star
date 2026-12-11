@@ -19,14 +19,7 @@
 
 ---
 
-### 📊 统计
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Duo-Star&days=30" height="150" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Duo-Star&layout=compact&langs_count=10&role=OWNER,COLLABORATOR" alt="Duo-Star's Top Langs" height="150" />
-</p>
-
-### 🧊 3D 贡献图
+### 贡献
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-season-animate.svg" alt="Duo-Star's 3D contribution graph" />

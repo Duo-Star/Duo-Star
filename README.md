@@ -11,11 +11,11 @@
 ---
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-season-animate.svg" width="33%" alt="Duo-Star's 3D contribution graph" />
+  <img src="./profile-3d-contrib/profile-season-animate.svg" width="60%" alt="Duo-Star's 3D contribution graph" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=lua,dart,flutter,rust,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=lua,dart,flutter,rust,androidstudio" width="60%" />
 </p>
 
 ## 我很高兴与你交朋友
